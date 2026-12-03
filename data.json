@@ -1,6 +1,27 @@
 {
   "solicitacoes": [
     {
+      "id": "sc_1796294572391_q9atv",
+      "numero": "SC-2026-087",
+      "obra": "AVENIDA",
+      "solicitante": "Francieli",
+      "itens": [
+        {
+          "descricao": "Pedra de areia",
+          "tipo": "material",
+          "unidade": "UN",
+          "quantidade": 20,
+          "prioridade": "baixa"
+        }
+      ],
+      "observacoes": "",
+      "status": "pendente",
+      "dataCriacao": "2026-12-03T15:00:00.000Z",
+      "previsaoEntrega": null,
+      "fornecedor": null,
+      "oc": null
+    },
+    {
       "id": "sc_1796231697577_6uv13",
       "numero": "SC-2026-086",
       "obra": "AVENIDA",
